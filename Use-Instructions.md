@@ -14,8 +14,6 @@
 
    `docker-compose up -d`
 
-   Info: The databases storage data will be saved at `./data`
-
 4. **Examples of others Docker Compose commands:**
 
    1. To see the containers status:  `docker-coompose ps`
