@@ -12,4 +12,4 @@
    2. To stop the containers:  `docker-compose stop`
    3. To list other commands available:  `docker-compose --help`
 
-4. **Enjoy and have fun!**
+4. **Enjoy it and have fun!**
