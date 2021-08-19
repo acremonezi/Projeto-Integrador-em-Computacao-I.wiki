@@ -1,5 +1,3 @@
-### Instructions:
-
 1. **Install Docker Infrastructure (If you do not already have it installed):**
 
    1. Install Docker: https://docs.docker.com/engine/install/
