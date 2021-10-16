@@ -35,5 +35,5 @@
 6. Create Django App: Name = **user**
     1. `python3 manage.py startapp user`
 
-7. Criar SuperUser:
+7. Create SuperUser:
     1.  `python3 manage.py createsuperuser`
