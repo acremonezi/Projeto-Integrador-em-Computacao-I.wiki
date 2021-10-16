@@ -35,9 +35,9 @@
 6. Create Django App: Name = **student**
     1. `python3 manage.py startapp student`
     2. Remember that Django user a MVT structure:
-        1.1 M: 
-        1.1 V:
-        1.1 T:
+        1. M: 
+        1. V:
+        1. T:
 
 
 7. Create **URL** on **./certification/urls.py**
