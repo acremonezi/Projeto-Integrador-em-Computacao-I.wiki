@@ -109,5 +109,5 @@
     2. `python3 manage.py makemigrations`
     3. `python3 manage.py migrate`
 
-13. Create SuperUser:
+13. Create **SuperUser**:
     1.  `python3 manage.py createsuperuser`
