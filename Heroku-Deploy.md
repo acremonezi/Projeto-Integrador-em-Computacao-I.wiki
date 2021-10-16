@@ -1,6 +1,4 @@
-# 02 - Heroku Deploy
-
-12. Steps:
+1. Steps:
     1. Create a file called `Procfile` with the content `web: gunicorn certification.wsgi`
     2. `pip install gunicorn`
         1. ```
