@@ -28,16 +28,8 @@
 5. Editar Settings.py
     1. `LANGUAGE_CODE = 'pt-BR'`
     2. `TIME_ZONE = 'America/Sao_Paulo'`
-    3.  ```
-        STATIC_URL = '/static/'
-        STATICFILES_DIRS = (os.path.join(BASE_DIR, 'templates/static'),)
-        STATIC_ROOT = os.path.join('static')
-
-        MEDIA_ROOT = os.path.join(BASE_DIR,'media')
-        MEDIA_URL = '/media/'</code>
-        ```
     4. `import os`
-    5. `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
+    5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
 
 6. Criar app usuários, responsável pela autenticação dos usuários.
     1. `python3 manage.py startapp usuarios`
