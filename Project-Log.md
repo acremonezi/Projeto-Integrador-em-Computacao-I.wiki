@@ -34,10 +34,10 @@
 
 6. Create Django App: Name = **student**
     1. `python3 manage.py startapp student`
-    2. Remember that Django user a MVT structure:
-        1. M: 
-        1. V:
-        1. T:
+    2. Django user a MVT structure:
+        1. M: Model responsable for DB.
+        1. V: View responsable for the project logic.
+        1. T: Template responsable for what user's actually see.
 
 
 7. Create **URL** on **./certification/urls.py**
