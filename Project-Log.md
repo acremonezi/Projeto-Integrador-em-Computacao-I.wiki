@@ -134,3 +134,7 @@
             search_fields = ('firstname', 'lastname', 'email')
             readonly_fields = ('password',)
         ```
+15. Several other changes on:
+    1. URL
+    2. Views 
+    3. Templates.
