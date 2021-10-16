@@ -22,9 +22,8 @@
         Successfully installed asgiref-3.4.1 django-3.2.8 pytz-2021.3 sqlparse-0.4.2
         ```
 
-
 4. Create Django Base Project:
-    1. `django-admin startproject certificados .`
+    1. `django-admin startproject **certification** .`
 
 5. Editar Settings.py
     1. `LANGUAGE_CODE = 'pt-BR'`
