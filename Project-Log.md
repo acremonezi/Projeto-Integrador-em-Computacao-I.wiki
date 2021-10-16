@@ -32,8 +32,8 @@
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
     6. Create directory: `./templates`
 
-6. Create Django App: Name = **user**
-    1. `python3 manage.py startapp user`
+6. Create Django App: Name = **student**
+    1. `python3 manage.py startapp student`
 
 
 7. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
