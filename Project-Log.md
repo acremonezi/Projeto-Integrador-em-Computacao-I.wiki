@@ -35,5 +35,10 @@
 6. Create Django App: Name = **user**
     1. `python3 manage.py startapp user`
 
-7. Create SuperUser:
+
+7. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
+    1. `python3 manage.py makemigrations`
+    2. `python3 manage.py migrate`
+
+8. Create SuperUser:
     1.  `python3 manage.py createsuperuser`
