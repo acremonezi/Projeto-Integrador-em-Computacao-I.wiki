@@ -36,7 +36,7 @@
     1. `python3 manage.py startapp student`
 
 
-7. Create URL on ./certification/urls.py
+7. Create URL on **./certification/urls.py**
     1. ```
        from django.contrib import admin
        from django.urls import path, include
@@ -47,7 +47,7 @@
        ]
        ```
 
-8. Create URL on ./student/urls.py
+8. Create URL on **./student/urls.py**
     1. ```
        from django.urls import path
        from . import views
