@@ -154,4 +154,7 @@
            ```
     3. `pip install django-on-heroku`
     4. `import django_heroku
+    5. Edit ./certification/settings.py:
+        1. Add on top `import django_heroku`
+        2. Add on bottom `django_heroku.settings(locals())`
 
