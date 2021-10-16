@@ -32,8 +32,8 @@
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
     6. Create directory: `./templates`
 
-6. Create Django App: Name = **users**
-    1. `python3 manage.py startapp users`
+6. Create Django App: Name = **user**
+    1. `python3 manage.py startapp user`
 
 7. Criar SuperUser:
     1.  `python3 manage.py createsuperuser`
