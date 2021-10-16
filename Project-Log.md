@@ -62,7 +62,7 @@
        ]
        ```
 
-8. Create **VIEW** functions to URLs on **./student/views.py**
+9. Create **VIEW** functions to URLs on **./student/views.py**
     1. ```
        from django.shortcuts import render
        from django.http import HttpResponse
@@ -81,6 +81,10 @@
            status = request.GET.get('status')
            return render(request, 'signin.html', {'status': status})
        ```
+10. Create Templates:
+    1. `./template/base.html
+    2. `./student/template/signin.html
+    3. `./student/template/signup.html
 
 8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
