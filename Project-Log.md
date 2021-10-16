@@ -37,8 +37,15 @@
 
 
 7. Create URL on ./certification/urls.py
-    1. `import include`
-    2. Add on urlpatterns:  `path('auth/', include('student.urls'))`
+    1. ```
+       from django.contrib import admin
+       from django.urls import path, include
+
+       urlpatterns = [
+           path('admin/', admin.site.urls),
+           path('auth/', include('student.urls')),
+       ]
+       ```
 
 8. Create URL on ./student/urls.py
     1. ```
