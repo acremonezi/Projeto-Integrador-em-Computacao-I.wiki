@@ -113,7 +113,7 @@
     1.  `python3 manage.py createsuperuser`
 
 
-14. Register the App **student** on Django Admin Panel by editing **./student/admin.py**:
+14. Register the **App student** on Django Admin Panel by editing **./student/admin.py**:
     1.  ```
         from django.contrib import admin
         from .models import Student
