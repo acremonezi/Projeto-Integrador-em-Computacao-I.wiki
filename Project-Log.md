@@ -82,9 +82,9 @@
            return render(request, 'signin.html', {'status': status})
        ```
 10. Create Templates:
-    1. `./template/base.html
-    2. `./student/template/signin.html
-    3. `./student/template/signup.html
+    1. `./template/base.html`
+    2. `./student/template/signin.html`
+    3. `./student/template/signup.html`
 
 8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
