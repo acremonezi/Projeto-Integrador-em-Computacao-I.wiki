@@ -40,6 +40,18 @@
     1. `import include`
     2. Add on urlpatterns:  `path('auth/', include('student.urls'))`
 
+8. Create URL on ./student/urls.py
+    1. ```
+       from django.urls import path
+       from . import views
+
+       urlpatterns = [
+           path('signup/', views.signup, name = 'signup'),
+           path('signin/', views.signin, name = 'signin'),
+       ]
+       ```
+
+
 
 8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
