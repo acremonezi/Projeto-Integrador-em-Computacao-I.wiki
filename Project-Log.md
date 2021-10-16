@@ -104,9 +104,9 @@
        ```
 
 
-8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
+12. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
     2. `python3 manage.py migrate`
 
-9. Create SuperUser:
+13. Create SuperUser:
     1.  `python3 manage.py createsuperuser`
