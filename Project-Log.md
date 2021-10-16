@@ -7,20 +7,20 @@
     1. `source venv/bin/activate`
 
 3.  Install Django Library:
-    1. `pip install django`
-    2. ```
-Collecting django
-  Downloading Django-3.2.8-py3-none-any.whl (7.9 MB)
-     |████████████████████████████████| 7.9 MB 6.6 MB/s 
-Collecting asgiref<4,>=3.3.2
-  Using cached asgiref-3.4.1-py3-none-any.whl (25 kB)
-Collecting pytz
-  Using cached pytz-2021.3-py2.py3-none-any.whl (503 kB)
-Collecting sqlparse>=0.2.2
-  Using cached sqlparse-0.4.2-py3-none-any.whl (42 kB)
-Installing collected packages: asgiref, pytz, sqlparse, django
-Successfully installed asgiref-3.4.1 django-3.2.8 pytz-2021.3 sqlparse-0.4.2
-```
+    1.  `pip install django`
+    2.  ```
+        Collecting django
+        Downloading Django-3.2.8-py3-none-any.whl (7.9 MB)
+            |████████████████████████████████| 7.9 MB 6.6 MB/s 
+        Collecting asgiref<4,>=3.3.2
+        Using cached asgiref-3.4.1-py3-none-any.whl (25 kB)
+        Collecting pytz
+        Using cached pytz-2021.3-py2.py3-none-any.whl (503 kB)
+        Collecting sqlparse>=0.2.2
+        Using cached sqlparse-0.4.2-py3-none-any.whl (42 kB)
+        Installing collected packages: asgiref, pytz, sqlparse, django
+        Successfully installed asgiref-3.4.1 django-3.2.8 pytz-2021.3 sqlparse-0.4.2
+        ```
 
 
 4. Create Django Base Project:
