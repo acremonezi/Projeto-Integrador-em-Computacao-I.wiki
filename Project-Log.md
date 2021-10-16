@@ -36,9 +36,14 @@
     1. `python3 manage.py startapp student`
 
 
-7. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
+7. Create URL on ./certification/urls.py
+    1. `import include`
+    2. Add on urlpatterns:  `path('auth/', include('student.urls'))`
+
+
+8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
     2. `python3 manage.py migrate`
 
-8. Create SuperUser:
+9. Create SuperUser:
     1.  `python3 manage.py createsuperuser`
