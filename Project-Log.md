@@ -81,10 +81,28 @@
            status = request.GET.get('status')
            return render(request, 'signin.html', {'status': status})
        ```
-10. Create Templates:
+10. Create **Templates**:
     1. `./template/base.html`
     2. `./student/template/signin.html`
     3. `./student/template/signup.html`
+
+
+11. Create **Models** on **./student/models.py:**
+    1. ```
+       from django.db import models
+
+       # Create your models here.
+
+       class Student(models.Model):
+           firstname = models.CharField(max_length = 100)
+           lastname = models.CharField(max_length = 100)
+           email = models.EmailField()
+           password = models.CharField(max_length = 64)
+       
+           def __str__(self) -> str:
+               return self.firstname
+       ```
+
 
 8. Create DB: During development we will use SQLite3 and after finish it, we will migrate it to MySQL.
     1. `python3 manage.py makemigrations`
