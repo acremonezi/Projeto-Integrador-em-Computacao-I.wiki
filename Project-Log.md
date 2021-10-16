@@ -1,12 +1,12 @@
 # Project Start up:
 
-1. Create Virtual Environment
+1. Create **Virtual Environment**
     1. `python3 -m venv venv`
 
-2. Activate Virtual Environment:
+2. Activate **Virtual Environment**:
     1. `source venv/bin/activate`
 
-3.  Install Django Library:
+3.  Install **Django Library**:
     1.  `pip install django`
         1.  ```
             Collecting django
@@ -22,17 +22,17 @@
             Successfully installed asgiref-3.4.1 django-3.2.8 pytz-2021.3 sqlparse-0.4.2
             ```
 
-4. Create Django Base Project: Name = **certification**
+4. Create **Django Base Project**: Name = **certification**
     1. `django-admin startproject certification .`
 
-5. Editar Settings.py
+5. Edit **./certification/Settings.py**
     1. `LANGUAGE_CODE = 'pt-BR'`
     2. `TIME_ZONE = 'America/Sao_Paulo'`
     4. `import os`
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
     6. Create directory: `./templates`
 
-6. Create Django App: Name = **student**
+6. Create **Django App:** Name = **student**
     1. `python3 manage.py startapp student`
     2. Django user a MVT structure:
         1. M: Model responsable for DB.
