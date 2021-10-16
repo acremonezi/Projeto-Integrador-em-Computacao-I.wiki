@@ -153,3 +153,5 @@
            Successfully installed gunicorn-20.1.0
            ```
     3. `pip install django-on-heroku`
+    4. `import django_heroku
+
