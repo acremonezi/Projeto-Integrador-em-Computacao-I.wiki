@@ -7,7 +7,7 @@
     1. `source venv/bin/activate`
 
 3.  Install **Django Library**:
-    1.  `pip install django`
+    1.  `pip install django pillow`
         1.  ```
             Collecting django
             Downloading Django-3.2.8-py3-none-any.whl (7.9 MB)
