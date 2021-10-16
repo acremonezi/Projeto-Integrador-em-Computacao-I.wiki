@@ -1,17 +1,30 @@
-# Python-Django-PyStack-Week
-Application using: Python, Django and MySQL
+# Project Start up:
 
-1. Criação do ambiente virtual:
+1. Create Virtual Environment
     1. `python3 -m venv venv`
 
-2. Ativar o ambiente virtual:
+2. Activate Virtual Environment:
     1. `source venv/bin/activate`
 
-3.  Instalar as Bibliotecas:
-    1. `pip install django pillow`
+3.  Install Django Library:
+    1. `pip install django`
+    2. ```
+Collecting django
+  Downloading Django-3.2.8-py3-none-any.whl (7.9 MB)
+     |████████████████████████████████| 7.9 MB 6.6 MB/s 
+Collecting asgiref<4,>=3.3.2
+  Using cached asgiref-3.4.1-py3-none-any.whl (25 kB)
+Collecting pytz
+  Using cached pytz-2021.3-py2.py3-none-any.whl (503 kB)
+Collecting sqlparse>=0.2.2
+  Using cached sqlparse-0.4.2-py3-none-any.whl (42 kB)
+Installing collected packages: asgiref, pytz, sqlparse, django
+Successfully installed asgiref-3.4.1 django-3.2.8 pytz-2021.3 sqlparse-0.4.2
+```
 
-4. Criar a estrutura base do projeto Django:
-    1. `django-admin startproject {nome_do_projeto} .`
+
+4. Create Django Base Project:
+    1. `django-admin startproject certificados .`
 
 5. Editar Settings.py
     1. `LANGUAGE_CODE = 'pt-BR'`
