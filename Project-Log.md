@@ -30,6 +30,7 @@
     2. `TIME_ZONE = 'America/Sao_Paulo'`
     4. `import os`
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
+    6. Create directory: `./templates`
 
 6. Criar app usuários, responsável pela autenticação dos usuários.
     1. `python3 manage.py startapp usuarios`
