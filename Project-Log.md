@@ -152,4 +152,4 @@
            Installing collected packages: gunicorn
            Successfully installed gunicorn-20.1.0
            ```
-    3. `pip install django-heroku` and the dependecy 'pip install psycopg2-binary'
+    3. `pip install django-on-heroku`
